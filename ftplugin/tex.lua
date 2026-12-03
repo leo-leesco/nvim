@@ -11,3 +11,4 @@ if vim.api.nvim_buf_get_name(0):match("%.tex$") then
 end
 
 vim.opt.formatprg = "latexindent"
+require "ensure_installed" (vim.opt.formatprg, { "brew install", vim.opt.formatprg })
