@@ -20,7 +20,7 @@ local languages = {
 	"typescript",
 	"php",
 	"css",
-	"html",
+	"superhtml",
 
 	-- markup
 	"markdown",
