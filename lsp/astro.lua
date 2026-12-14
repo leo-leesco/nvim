@@ -17,7 +17,7 @@ vim.api.nvim_create_autocmd("FileType", {
 	once = true,
 	callback = function()
 		require "ensure_installed" ("bun", { "brew tap oven-sh/bun", "brew install bun" })
-		require "ensure_installed" (server, { "bun install", "-g", server })
+		require "ensure_installed" (server, { "bun install -g @astrojs/language-server" })
 		require "ensure_installed" (formatter, { "bun install", "-g", formatter })
 	end,
 })
