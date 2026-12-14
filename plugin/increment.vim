@@ -21,7 +21,26 @@ function! s:Renumber(delta) abort
 	endfor
 endfunction
 
-vnoremap <silent> <C-a> :<C-u>call <SID>Renumber(v:count1)<CR>
-vnoremap <silent> <C-x> :<C-u>call <SID>Renumber(-v:count1)<CR>
+function! s:HasSpeedDatingMatch() abort
+	" Matches common date/time patterns (e.g. YYYY-MM-DD, DD/MM/YYYY, HH:MM)
+	let l:date_pat = '\<\d\{4\}[-/]\d\{1,2\}[-/]\d\{1,2\}\>\|\<\d\{1,2\}[-/]\d\{1,2\}[-/]\d\{2,4\}\>\|\<\d\{1,2\}:\d\{2\}\>'
+	for l:lnum in range(line("'<"), line("'>"))
+		if getline(l:lnum) =~# l:date_pat
+			return 1
+		endif
+	endfor
+	return 0
+endfunction
+
+function! s:VisualSmartIncrement(delta) abort
+	if s:HasSpeedDatingMatch() && exists('*speeddating#incrementvisual')
+		call speeddating#incrementvisual(a:delta)
+	else
+		call s:Renumber(a:delta)
+	endif
+endfunction
+
+vnoremap <silent> <C-a> :<C-u>call <SID>VisualSmartIncrement(v:count1)<CR>
+vnoremap <silent> <C-x> :<C-u>call <SID>VisualSmartIncrement(-v:count1)<CR>
 vnoremap g<C-a> <C-a>
 vnoremap g<C-x> <C-x>
