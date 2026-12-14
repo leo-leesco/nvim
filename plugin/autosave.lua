@@ -21,10 +21,17 @@ vim.api.nvim_create_autocmd("BufWritePre", {
 			end
 		end
 
-		-- fallback
-		if vim.bo[args.buf].formatprg ~= "" then
+		-- fallback : if fmtprg is an ex-command, run it on all lines (must take a range), otherwise indent as best-effort
+		local fmtprg = vim.bo[args.buf].formatprg
+		if fmtprg ~= "" then
 			local view = vim.fn.winsaveview()
-			vim.cmd("normal! gggqG")
+			if fmtprg:sub(1, 1) == ":" then
+				-- Strip leading ':' and run across all lines (1,$)
+				local cmd = vim.trim(fmtprg:sub(2))
+				vim.cmd("%" .. cmd)
+			else
+				vim.cmd("normal! gggqG")
+			end
 			vim.fn.winrestview(view) -- restore cursor position
 		end
 	end,
