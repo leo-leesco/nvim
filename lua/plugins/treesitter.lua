@@ -21,6 +21,7 @@ local languages = {
 	"php",
 	"css",
 	"superhtml",
+	"svelte",
 
 	-- markup
 	"markdown",
