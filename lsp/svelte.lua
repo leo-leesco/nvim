@@ -10,6 +10,7 @@
 --- ```
 
 local cmd = 'svelteserver'
+local formatter = "prettier"
 
 vim.api.nvim_create_autocmd("FileType", {
 	pattern = "svelte",
@@ -17,6 +18,8 @@ vim.api.nvim_create_autocmd("FileType", {
 	callback = function()
 		require "ensure_installed" ("bun", { "brew tap oven-sh/bun", "brew install bun" })
 		require "ensure_installed" (cmd, { "bun install -d svelte-language-server" })
+		require "ensure_installed" (formatter, { "bun add -d sv", formatter })
+		require "ensure_installed" (formatter, { "bunx sv add", formatter })
 	end,
 })
 
