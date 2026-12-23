@@ -45,6 +45,7 @@ return {
 	filetypes = { 'css', 'scss', 'less' },
 	init_options = { provideFormatter = true }, -- needed to enable formatting capabilities
 	root_markers = { 'package.json', '.git' },
+	---@diagnostic disable-next-line: undefined-doc-name
 	---@type lspconfig.settings.cssls
 	settings = {
 		css = { validate = true },
