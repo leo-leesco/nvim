@@ -1,4 +1,4 @@
-vim.opt.completeopt = { "menu", "menuone", "noselect", "popup" }
+vim.opt.completeopt = { "fuzzy", "longest", "menu", "menuone", "noselect", "popup" }
 vim.opt.autocomplete = true -- Neovim 0.12+
 
 vim.api.nvim_create_autocmd("LspAttach", {
