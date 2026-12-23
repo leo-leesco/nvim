@@ -27,7 +27,14 @@ return {
 				-- so Trouble simply never auto-opens *for* tex diagnostics (it still
 				-- opens for other filetypes, even with a .tex buffer also open).
 				filter = {
-					["not"] = { ft = { "tex", "plaintex", "coq" } },
+					["not"] = {
+						ft = {
+							"tex",
+							"plaintex",
+							"coq",
+							"lazy"
+						}
+					},
 				},
 			}
 		}
