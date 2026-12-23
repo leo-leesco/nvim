@@ -29,6 +29,6 @@
   "typst-preview.nvim": { "branch": "master", "commit": "b231e0e318378782b210ab57aaf7d81d3b0eea12" },
   "vim-easy-align": { "branch": "master", "commit": "9815a55dbcd817784458df7a18acacc6f82b1241" },
   "vim-textobj-user": { "branch": "master", "commit": "41a675ddbeefd6a93664a4dc52f302fe3086a933" },
-  "vimtex": { "branch": "master", "commit": "daf575db25140aea53506dd4df4bb184d267f509" },
+  "vimtex": { "branch": "master", "commit": "dd0b9f678024a7956530c622fcf504d3b9aed380" },
   "vsrocq.nvim": { "branch": "main", "commit": "dfa0e5a9e6b9fbd065fc6d9e1ec53e28f3dc11c5" }
 }
