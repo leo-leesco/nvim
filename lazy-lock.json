@@ -5,8 +5,8 @@
   "apathy": { "branch": "master", "commit": "27128a0f55189724c841843ba41cd33cf7186032" },
   "characterize": { "branch": "master", "commit": "a8bffac6cead6b2869d939ecad06312b187a4c79" },
   "cornelis": { "branch": "parenthesize", "commit": "c36b655754ef4bd4f4ffc29702f67406cb29328c" },
-  "csv.vim": { "branch": "master", "commit": "0b3f82afd99979301acfc7a8dc8eeeff54dedf18" },
-  "emmet-vim": { "branch": "master", "commit": "92ef2f74f4093edc99db5e9e4cf7e40116a85bd6" },
+  "csv.vim": { "branch": "master", "commit": "39147a36e749bb12c27b5fdaa81d1dc90c1787d2" },
+  "emmet-vim": { "branch": "master", "commit": "105d9e6040e67d5d55f8d7b23a157a0bbec2efa1" },
   "eunuch": { "branch": "master", "commit": "929490937745cd96130d3e7948f762f0aa403314" },
   "file-line": { "branch": "master", "commit": "a9c0f4054e295ac08029e65d34a4ed539bc9b4c5" },
   "fugitive": { "branch": "master", "commit": "3b753cf8c6a4dcde6edee8827d464ba9b8c4a6f0" },
@@ -19,7 +19,7 @@
   "nightfox.nvim": { "branch": "main", "commit": "4dacd3f0185a2227bdf3b6c0975a8f0bf87cac9a" },
   "nvim-dap": { "branch": "master", "commit": "844fb68fb8716fb85e68e133668f4f195ac7aa5f" },
   "nvim-hs.vim": { "branch": "develop", "commit": "d4a6b7278ae6a1fdc64e300c3ebc1e24719af342" },
-  "nvim-treesitter": { "branch": "main", "commit": "8ba77e79d8d734ac2184bfee0aaff397d3eb7f49" },
+  "nvim-treesitter": { "branch": "main", "commit": "cd617932b93b88306d0e54dfd74b1b79e94ab17a" },
   "nvim-treesitter-textobjects": { "branch": "main", "commit": "34c0fd669f59b4e4f3d5d0e35989007cce9d7a4c" },
   "obsession": { "branch": "master", "commit": "dad3b5a1f9b661e27cb77fc69308287349d3cf30" },
   "render-markdown.nvim": { "branch": "main", "commit": "980585a14875971b375d7736e1ac35152834fce0" },
@@ -30,6 +30,6 @@
   "typst-preview.nvim": { "branch": "master", "commit": "b231e0e318378782b210ab57aaf7d81d3b0eea12" },
   "vim-easy-align": { "branch": "master", "commit": "9815a55dbcd817784458df7a18acacc6f82b1241" },
   "vim-textobj-user": { "branch": "master", "commit": "41a675ddbeefd6a93664a4dc52f302fe3086a933" },
-  "vimtex": { "branch": "master", "commit": "98bf9424dcf7c51c9e15870a207bf4528be7d79a" },
+  "vimtex": { "branch": "master", "commit": "f82ac76e7e5c84db98f0530b2d95bfe47e71d37b" },
   "vsrocq.nvim": { "branch": "main", "commit": "dfa0e5a9e6b9fbd065fc6d9e1ec53e28f3dc11c5" }
 }
